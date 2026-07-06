@@ -1,0 +1,76 @@
+/* Style for the form container */
+.form-container {
+    width: 50%; /* Set the width to 50% of the viewport */
+    max-width: 400px; /* Set a maximum width for larger screens */
+    margin: 50px auto; /* Center the form vertically and horizontally */
+    padding: 20px; /* Add padding inside the container */
+    border: 5px solid #e6ff5b; /* Add a border */
+    border-radius: 12px; /* Rounded corners */
+    box-shadow: 0 4px 8px rgba(217, 255, 0, 0.938); /* Subtle shadow for depth */
+    background-color: #f9f9f9; /* Background color */
+}
+
+/* Style for the inputs and button */
+.form-container input[type="email"], 
+.form-container input[type="password"], 
+.form-container button {
+    width: 100%; /* Full width for inputs and button */
+    padding: 10px; /* Add padding inside the elements */
+    margin: 10px 0; /* Space between elements */
+    border: 1px solid #ccc; /* Border for inputs */
+    border-radius: 5px; /* Rounded corners */
+    font-size: 14px; /* Adjust font size */
+}
+.form-container input[type="text"]{
+    width: 100%;    /*full width for input button*/
+    border: 1px solid#ccc; /*this will add padding inside a textbox*/
+    border-radius: 5px; /* Rounded corners */
+    padding: 10px;  /* Add padding inside the elements */
+    font-size: 14px;
+    margin: 10px 0; /* Space between elements */
+}
+
+
+
+.form-container input[type="text"]:hover{
+    border-color:#d9ff00; /*this will change the border color to red on hover*/
+}
+.form-container input[type="email"]:hover{
+    border-color:#d9ff00; /*this will change the border color to red on hover*/
+}
+.form-container input[type="password"]:hover{
+    border-color:#d9ff00; /*this will change the border color to red on hover*/
+}
+
+
+
+/* Style for the button */
+.form-container button {
+    background-color: #fdff6a; /* light red background */
+    color: rgb(0, 0, 0); /* black text */
+    border: none; /* Remove border */
+    cursor: pointer; /* Change cursor on hover */
+    font-weight: 580;  /* this will change the font weight*/
+}
+
+.form-container button:hover {
+    background-color: #fffb00; /* Darker button to dark red on hover on hover */
+}
+
+/* Style for the heading */
+.form-container h1 {
+    text-align: center; /* Center the heading */
+    font-family: Arial, sans-serif; /* Font styling */
+    margin-bottom: 20px; /* Space below the heading */
+}
+#sign{
+    text-align: center;
+}
+a{
+    text-decoration: none;
+}
+
+body{
+    background-color: #e6ff5b;
+    background-image: url('images.jpg');
+}

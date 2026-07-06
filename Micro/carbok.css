@@ -1,0 +1,356 @@
+     :root {
+      --primary: #FF7B00;
+      --primary-light: #FF9838;
+      --primary-dark: #E66A00;
+      --secondary: #003366;
+      --light: #F8F9FA;
+      --dark: #212529;
+      --gray: #6C757D;
+      --light-gray: #E9ECEF;
+      --border-radius: 12px;
+      --shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+      --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background-color: #FAFAFA;
+      color: var(--dark);
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Header */
+    header {
+      background-color: white;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      padding: 1rem 0;
+    }
+
+    .header-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      text-decoration: none;
+      color: var(--secondary);
+      font-weight: 700;
+      font-size: 1.5rem;
+    }
+
+    .logo i {
+      color: var(--primary);
+      margin-right: 0.5rem;
+      font-size: 1.8rem;
+    }
+
+    /* Main Content */
+    .booking-container {
+      max-width: 1200px;
+      margin: 2rem auto;
+      padding: 0 2rem;
+      flex: 1;
+    }
+
+    .booking-header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .booking-header h1 {
+      color: var(--secondary);
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+      position: relative;
+      display: inline-block;
+    }
+
+    .booking-header h1::after {
+      content: '';
+      position: absolute;
+      bottom: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 80px;
+      height: 4px;
+      background: linear-gradient(90deg, var(--primary), var(--primary-light));
+      border-radius: 2px;
+    }
+
+    .booking-header p {
+      color: var(--gray);
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    /* Booking Card */
+    .booking-card {
+      display: flex;
+      background-color: white;
+      border-radius: var(--border-radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      transition: var(--transition);
+    }
+
+    .booking-card:hover {
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.12);
+      transform: translateY(-5px);
+    }
+
+    .car-display {
+      flex: 1;
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #F5F7FA 0%, #E4E8EB 100%);
+      position: relative;
+    }
+
+    .car-display::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: -1px;
+      width: 40px;
+      height: 100%;
+      background: linear-gradient(to left, rgba(248, 249, 250, 1), rgba(248, 249, 250, 0));
+      z-index: 1;
+    }
+
+    .car-image {
+      max-width: 100%;
+      max-height: 400px;
+      object-fit: contain;
+      border-radius: calc(var(--border-radius) - 4px);
+      filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.1));
+      transition: var(--transition);
+    }
+
+    .car-image:hover {
+      transform: scale(1.02);
+      filter: drop-shadow(0 6px 16px rgba(0, 0, 0, 0.15));
+    }
+
+    .car-info {
+      margin-top: 2rem;
+      text-align: center;
+    }
+
+    .car-info h3 {
+      color: var(--secondary);
+      margin-bottom: 0.5rem;
+      font-size: 1.5rem;
+    }
+
+    .car-specs {
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      margin-top: 1rem;
+    }
+
+    .spec-item {
+      display: flex;
+      align-items: center;
+      color: var(--gray);
+    }
+
+    .spec-item i {
+      color: var(--primary);
+      margin-right: 0.5rem;
+    }
+
+    /* Booking Form */
+    .booking-form {
+      flex: 1;
+      padding: 3rem;
+    }
+
+    .form-group {
+      margin-bottom: 1.5rem;
+    }
+
+    label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+      color: var(--dark);
+    }
+
+    input, select {
+      width: 100%;
+      padding: 1rem;
+      border: 2px solid var(--light-gray);
+      border-radius: var(--border-radius);
+      font-size: 1rem;
+      transition: var(--transition);
+    }
+
+    input:focus, select:focus {
+      border-color: var(--primary);
+      outline: none;
+      box-shadow: 0 0 0 4px rgba(255, 123, 0, 0.15);
+    }
+
+    .date-group {
+      display: flex;
+      gap: 1rem;
+    }
+
+    .date-group .form-group {
+      flex: 1;
+    }
+
+    input[type="date"] {
+      background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23ff7b00'%3e%3cpath d='M19 4h-1V2h-2v2H8V2H6v2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10z'/%3e%3c/svg%3e");
+      background-repeat: no-repeat;
+      background-position: right 1rem center;
+      background-size: 1.25rem;
+      padding-right: 2.5rem;
+    }
+
+    select {
+      appearance: none;
+      background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23ff7b00'%3e%3cpath d='M7 10l5 5 5-5z'/%3e%3c/svg%3e");
+      background-repeat: no-repeat;
+      background-position: right 1rem center;
+      background-size: 1.25rem;
+      padding-right: 2.5rem;
+    }
+
+    /* Price Summary */
+    .price-summary {
+      background-color: var(--light);
+      padding: 1.5rem;
+      border-radius: var(--border-radius);
+      margin-top: 2rem;
+      border-left: 4px solid var(--primary);
+    }
+
+    .price-item {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 0.75rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 1px dashed var(--light-gray);
+    }
+
+    .price-total {
+      font-weight: 700;
+      font-size: 1.25rem;
+      color: var(--secondary);
+      display: flex;
+      justify-content: space-between;
+      margin-top: 0.5rem;
+      padding-top: 0.75rem;
+    }
+
+    .price-total span {
+      color: var(--primary);
+    }
+
+    /* Submit Button */
+    .submit-btn {
+      width: 100%;
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+      color: white;
+      border: none;
+      padding: 1.25rem;
+      font-size: 1.1rem;
+      font-weight: 600;
+      border-radius: var(--border-radius);
+      cursor: pointer;
+      transition: var(--transition);
+      margin-top: 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.75rem;
+    }
+
+    .submit-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 20px rgba(255, 123, 0, 0.3);
+    }
+
+    /* Footer */
+    footer {
+      background-color: var(--secondary);
+      color: white;
+      padding: 2rem 0;
+      text-align: center;
+      margin-top: 3rem;
+    }
+
+    .footer-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 992px) {
+      .booking-card {
+        flex-direction: column;
+      }
+
+      .car-display::before {
+        display: none;
+      }
+
+      .car-image {
+        max-height: 300px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .booking-header h1 {
+        font-size: 2rem;
+      }
+
+      .booking-form {
+        padding: 2rem;
+      }
+
+      .date-group {
+        flex-direction: column;
+        gap: 0;
+      }
+    }
+
+    @media (max-width: 576px) {
+      .header-container, .booking-container {
+        padding: 0 1rem;
+      }
+
+      .booking-header h1 {
+        font-size: 1.75rem;
+      }
+
+      .car-specs {
+        flex-direction: column;
+        gap: 0.5rem;
+      }
+
+      .booking-form {
+        padding: 1.5rem;
+      }
+    }
